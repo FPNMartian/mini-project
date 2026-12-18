@@ -248,7 +248,7 @@ CONTACT
 */
 
 .section__card--contact {
-  border: 1.5 px dashed #c231c2;
+  border: 1.5px dashed #c231c2;
   width: 95%;
   border-radius: 16px;
 }
@@ -347,7 +347,8 @@ SMALL SCREEN
   .section__description--wrapper {
     width: 100%;
   }
-  input, textarea {
+  input,
+  textarea {
     width: 400px;
   }
 }
